@@ -1,3 +1,3 @@
 # Title
 
-This is Example 2 
+This is Example 2.
